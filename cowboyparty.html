@@ -1,0 +1,4111 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cowboy Party 2026 | Registro Oficial</title>
+
+<!-- =====================================================
+     BOOTSTRAP
+===================================================== -->
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<!-- =====================================================
+     BOOTSTRAP ICONS
+===================================================== -->
+
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- =====================================================
+     AOS
+===================================================== -->
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+<!-- =====================================================
+     GOOGLE FONT
+===================================================== -->
+
+<link
+href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+rel="stylesheet">
+
+<!-- =====================================================
+     JSPDF
+===================================================== -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- =====================================================
+     JSPDF AUTOTABLE
+===================================================== -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+
+
+<style>
+
+/* =====================================================
+   VARIABLES
+===================================================== */
+
+:root{
+
+    --brown:#A16A0A;
+    --brown-dark:#7B5005;
+
+    --green:#88A92E;
+    --green-dark:#667F1C;
+
+    --black:#111111;
+    --gray:#707070;
+
+    --light:#F7F7F5;
+    --white:#FFFFFF;
+
+    --border:#E8E8E8;
+
+    --shadow:
+        0 25px 70px rgba(0,0,0,.09);
+}
+
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Montserrat',sans-serif;
+
+    background:#ffffff;
+
+    color:var(--black);
+
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+}
+
+.container{
+    max-width:1200px;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:18px 0;
+
+    z-index:9999;
+
+    transition:
+        background .4s ease,
+        padding .4s ease,
+        box-shadow .4s ease,
+        backdrop-filter .4s ease;
+}
+
+
+.navbar.scrolled{
+
+    background:rgba(255,255,255,.97);
+
+    backdrop-filter:blur(18px);
+
+    padding:8px 0;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.08);
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo{
+
+    height:72px;
+
+    width:auto;
+
+    object-fit:contain;
+
+    transition:.4s ease;
+}
+
+.navbar.scrolled .logo{
+    height:56px;
+}
+
+
+/* =====================================================
+   LINKS
+===================================================== */
+
+.nav-link{
+
+    position:relative;
+
+    color:#111111 !important;
+
+    font-size:.82rem;
+
+    font-weight:800;
+
+    letter-spacing:.3px;
+
+    margin-left:30px;
+
+    transition:.3s ease;
+}
+
+.nav-link:hover{
+    color:var(--green) !important;
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-7px;
+
+    width:0;
+    height:2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--green)
+        );
+
+    transition:.3s ease;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+
+/* =====================================================
+   BOTON NAVBAR
+===================================================== */
+
+.nav-register{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    background:var(--brown);
+
+    color:#ffffff !important;
+
+    padding:13px 23px !important;
+
+    border-radius:50px;
+
+    margin-left:25px;
+
+    box-shadow:
+        0 10px 28px rgba(161,106,10,.22);
+
+    transition:.35s ease;
+}
+
+.nav-register:hover{
+
+    background:var(--green);
+
+    color:#ffffff !important;
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 12px 30px rgba(136,169,46,.25);
+}
+
+.nav-register::after{
+    display:none;
+}
+
+
+/* =====================================================
+   MOBILE TOGGLE
+===================================================== */
+
+.navbar-toggler{
+
+    border:none;
+
+    background:#ffffff;
+
+    padding:9px 12px;
+
+    border-radius:10px;
+
+    box-shadow:
+        0 5px 18px rgba(0,0,0,.08);
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    width:100%;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+    background-image:
+        url('banneer.jpg');
+
+    background-size:cover;
+
+    background-position:center center;
+
+    background-repeat:no-repeat;
+}
+
+
+/* =====================================================
+   OVERLAY TRANSPARENTE
+===================================================== */
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1;
+
+    background:transparent;
+
+    pointer-events:none;
+}
+
+
+/* =====================================================
+   LUZ SUAVE
+===================================================== */
+
+.hero-light{
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,.16),
+            transparent 70%
+        );
+
+    top:-250px;
+
+    right:-150px;
+
+    z-index:2;
+
+    pointer-events:none;
+
+    animation:
+        lightFloat 8s ease-in-out infinite alternate;
+}
+
+@keyframes lightFloat{
+
+    from{
+
+        transform:
+            translate(0,0)
+            scale(1);
+    }
+
+    to{
+
+        transform:
+            translate(-70px,60px)
+            scale(1.12);
+    }
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    width:100%;
+
+    max-width:950px;
+
+    text-align:center;
+
+    padding:
+        160px 25px
+        100px;
+}
+
+
+/* =====================================================
+   ETIQUETA
+===================================================== */
+
+.hero-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    padding:10px 19px;
+
+    border-radius:50px;
+
+    background:
+        rgba(255,255,255,.82);
+
+    border:
+        1px solid rgba(136,169,46,.25);
+
+    backdrop-filter:blur(10px);
+
+    color:var(--black);
+
+    font-size:.72rem;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:25px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.08);
+}
+
+.hero-tag span{
+
+    width:8px;
+
+    height:8px;
+
+    background:var(--green);
+
+    border-radius:50%;
+
+    box-shadow:
+        0 0 15px rgba(136,169,46,.7);
+
+    animation:
+        pulseDot 1.8s infinite;
+}
+
+@keyframes pulseDot{
+
+    0%,100%{
+
+        transform:scale(1);
+
+        opacity:1;
+    }
+
+    50%{
+
+        transform:scale(1.6);
+
+        opacity:.5;
+    }
+}
+
+
+/* =====================================================
+   TITULO HERO
+===================================================== */
+
+.hero h1{
+
+    color:var(--black);
+
+    font-size:
+        clamp(
+            2.5rem,
+            5.5vw,
+            5.2rem
+        );
+
+    font-weight:900;
+
+    line-height:1.02;
+
+    letter-spacing:-2.5px;
+
+    margin-bottom:25px;
+
+    text-shadow:
+        0 2px 0 rgba(255,255,255,.95),
+        0 6px 25px rgba(255,255,255,.45);
+}
+
+.hero h1 span{
+
+    color:var(--green);
+
+    text-shadow:
+        0 2px 0 rgba(255,255,255,.95),
+        0 5px 20px rgba(255,255,255,.45);
+}
+
+
+/* =====================================================
+   DESCRIPCION
+===================================================== */
+
+.hero-description{
+
+    max-width:760px;
+
+    margin:
+        0 auto 38px;
+
+    color:#111111;
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+    font-weight:600;
+
+    text-shadow:
+        0 1px 0 rgba(255,255,255,.95),
+        0 4px 20px rgba(255,255,255,.5);
+}
+
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+}
+
+
+/* =====================================================
+   BOTON PRINCIPAL
+===================================================== */
+
+.btn-cowboy{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    min-width:205px;
+
+    padding:16px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--brown),
+            #C48612
+        );
+
+    color:#ffffff;
+
+    font-size:.82rem;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+    box-shadow:
+        0 14px 35px rgba(161,106,10,.28);
+
+    transition:.35s ease;
+}
+
+.btn-cowboy:hover{
+
+    color:#ffffff;
+
+    transform:
+        translateY(-5px)
+        scale(1.02);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--green),
+            var(--green-dark)
+        );
+
+    box-shadow:
+        0 18px 40px rgba(136,169,46,.30);
+}
+
+.btn-cowboy i{
+    transition:.3s ease;
+}
+
+.btn-cowboy:hover i{
+    transform:translateX(5px);
+}
+
+
+/* =====================================================
+   BOTON SECUNDARIO
+===================================================== */
+
+.btn-secondary-cowboy{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    min-width:190px;
+
+    padding:15px 28px;
+
+    border-radius:50px;
+
+    border:
+        2px solid
+        rgba(17,17,17,.35);
+
+    background:
+        rgba(255,255,255,.70);
+
+    backdrop-filter:blur(10px);
+
+    color:#111111;
+
+    font-size:.82rem;
+
+    font-weight:800;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.06);
+}
+
+.btn-secondary-cowboy:hover{
+
+    background:#111111;
+
+    color:#ffffff;
+
+    border-color:#111111;
+
+    transform:translateY(-4px);
+}
+
+
+/* =====================================================
+   SCROLL
+===================================================== */
+
+.scroll-down{
+
+    position:absolute;
+
+    bottom:28px;
+
+    left:50%;
+
+    transform:
+        translateX(-50%);
+
+    z-index:8;
+
+    color:#111111;
+
+    font-size:22px;
+
+    animation:
+        scrollBounce 2s infinite;
+
+    text-shadow:
+        0 2px 10px rgba(255,255,255,.9);
+}
+
+.scroll-down::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:38px;
+
+    height:60px;
+
+    border:
+        2px solid
+        rgba(17,17,17,.35);
+
+    border-radius:30px;
+
+    left:50%;
+
+    top:-18px;
+
+    transform:
+        translateX(-50%);
+}
+
+@keyframes scrollBounce{
+
+    0%,100%{
+
+        transform:
+            translate(-50%,0);
+    }
+
+    50%{
+
+        transform:
+            translate(-50%,9px);
+    }
+}
+
+
+/* =====================================================
+   LINEA INFERIOR
+===================================================== */
+
+.hero-bottom-line{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--green),
+            var(--brown)
+        );
+
+    background-size:200% 100%;
+
+    animation:
+        gradientMove 5s linear infinite;
+
+    z-index:10;
+}
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0%;
+    }
+
+    100%{
+        background-position:200%;
+    }
+}
+
+
+/* =====================================================
+   SECCIONES
+===================================================== */
+
+.section{
+
+    padding:110px 0;
+}
+
+.section-light{
+    background:var(--light);
+}
+
+.section-header{
+
+    max-width:720px;
+
+    margin:
+        0 auto 65px;
+
+    text-align:center;
+}
+
+.section-label{
+
+    color:var(--green);
+
+    font-size:.72rem;
+
+    font-weight:900;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    margin-bottom:12px;
+}
+
+.section-title{
+
+    font-size:
+        clamp(
+            2rem,
+            4vw,
+            3rem
+        );
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    letter-spacing:-1.2px;
+
+    margin-bottom:18px;
+}
+
+.section-title span{
+    color:var(--brown);
+}
+
+.section-description{
+
+    color:var(--gray);
+
+    font-size:.92rem;
+
+    line-height:1.8;
+}
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.info-card{
+
+    position:relative;
+
+    height:100%;
+
+    background:#ffffff;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:25px;
+
+    padding:45px 32px;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        border .4s ease;
+}
+
+.info-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--green)
+        );
+
+    transform:
+        scaleX(0);
+
+    transform-origin:left;
+
+    transition:.4s ease;
+}
+
+.info-card:hover{
+
+    transform:
+        translateY(-12px);
+
+    border-color:transparent;
+
+    box-shadow:
+        var(--shadow);
+}
+
+.info-card:hover::before{
+    transform:scaleX(1);
+}
+
+
+/* =====================================================
+   ICONOS
+===================================================== */
+
+.icon-box{
+
+    width:78px;
+    height:78px;
+
+    margin:
+        0 auto 25px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:22px;
+
+    color:#ffffff;
+
+    font-size:30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--brown),
+            var(--green)
+        );
+
+    box-shadow:
+        0 12px 25px rgba(161,106,10,.15);
+
+    transition:.4s ease;
+}
+
+.info-card:hover .icon-box{
+
+    transform:
+        rotate(-5deg)
+        scale(1.08);
+}
+
+.info-card h4{
+
+    font-size:1.12rem;
+
+    font-weight:800;
+
+    margin-bottom:14px;
+}
+
+.info-card p{
+
+    margin:0;
+
+    color:var(--gray);
+
+    font-size:.86rem;
+
+    line-height:1.75;
+}
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.counter-section{
+
+    position:relative;
+
+    padding:100px 0;
+
+    color:#ffffff;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--brown),
+            var(--green)
+        );
+}
+
+.counter-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:600px;
+    height:600px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+
+    top:-400px;
+
+    right:-100px;
+}
+
+.counter-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(255,255,255,.10);
+
+    bottom:-300px;
+
+    left:-150px;
+}
+
+.counter-header{
+
+    position:relative;
+
+    z-index:3;
+
+    text-align:center;
+
+    margin-bottom:55px;
+}
+
+.counter-header .section-label{
+
+    color:#ffffff;
+
+    opacity:.8;
+}
+
+.counter-header h2{
+
+    font-size:
+        clamp(
+            2rem,
+            4vw,
+            2.8rem
+        );
+
+    font-weight:800;
+
+    margin-bottom:12px;
+}
+
+.counter-header p{
+
+    font-size:.9rem;
+
+    opacity:.85;
+}
+
+.time-box{
+
+    position:relative;
+
+    z-index:3;
+
+    text-align:center;
+
+    padding:15px;
+}
+
+.time-number{
+
+    font-size:
+        clamp(
+            2.5rem,
+            6vw,
+            4.8rem
+        );
+
+    line-height:1;
+
+    font-weight:800;
+
+    margin-bottom:12px;
+}
+
+.time-label{
+
+    font-size:.68rem;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+    opacity:.8;
+}
+
+.time-box:not(:last-child)::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+
+    top:50%;
+
+    transform:
+        translateY(-50%);
+
+    width:1px;
+
+    height:65px;
+
+    background:
+        rgba(255,255,255,.2);
+}
+
+
+/* =====================================================
+   REGISTRO
+===================================================== */
+
+.registration-section{
+
+    padding:120px 0;
+
+    background:#ffffff;
+}
+
+.form-wrapper{
+
+    max-width:950px;
+
+    margin:auto;
+
+    padding:60px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:30px;
+
+    background:#ffffff;
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.08);
+}
+
+.form-header{
+
+    text-align:center;
+
+    margin-bottom:45px;
+}
+
+.form-header h2{
+
+    font-size:
+        clamp(
+            2rem,
+            4vw,
+            2.7rem
+        );
+
+    font-weight:800;
+
+    margin-bottom:12px;
+}
+
+.form-header h2 span{
+    color:var(--brown);
+}
+
+.form-header p{
+
+    color:var(--gray);
+
+    font-size:.85rem;
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.form-label{
+
+    display:block;
+
+    color:#333333;
+
+    font-size:.72rem;
+
+    font-weight:800;
+
+    letter-spacing:.6px;
+
+    margin-bottom:9px;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.form-control,
+.form-select{
+
+    width:100%;
+
+    height:58px;
+
+    border:
+        1px solid #dedede;
+
+    border-radius:14px;
+
+    background:#ffffff;
+
+    padding:0 18px;
+
+    color:#222222;
+
+    font-family:'Montserrat',sans-serif;
+
+    font-size:.82rem;
+
+    transition:.3s ease;
+}
+
+.form-control::placeholder{
+    color:#aaa;
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--brown);
+
+    box-shadow:
+        0 0 0 4px
+        rgba(161,106,10,.08);
+}
+
+textarea.form-control{
+
+    height:140px;
+
+    padding:17px;
+
+    resize:none;
+}
+
+
+/* =====================================================
+   CIUDADES
+===================================================== */
+
+.city-options{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:15px;
+}
+
+.city-option{
+
+    position:relative;
+}
+
+.city-option input{
+
+    position:absolute;
+
+    opacity:0;
+
+    pointer-events:none;
+}
+
+.city-card{
+
+    cursor:pointer;
+
+    min-height:115px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    border:
+        1px solid #dedede;
+
+    border-radius:18px;
+
+    background:#ffffff;
+
+    transition:.35s ease;
+}
+
+.city-card i{
+
+    font-size:26px;
+
+    color:var(--brown);
+
+    margin-bottom:9px;
+
+    transition:.35s ease;
+}
+
+.city-card span{
+
+    font-size:.8rem;
+
+    font-weight:800;
+}
+
+.city-card:hover{
+
+    transform:
+        translateY(-4px);
+
+    border-color:var(--green);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.06);
+}
+
+.city-option input:checked
++ .city-card{
+
+    border-color:var(--green);
+
+    background:
+        rgba(136,169,46,.06);
+
+    box-shadow:
+        0 12px 30px
+        rgba(136,169,46,.12);
+}
+
+.city-option input:checked
++ .city-card i{
+
+    color:var(--green);
+
+    transform:
+        scale(1.12);
+}
+
+
+/* =====================================================
+   CHECKBOX
+===================================================== */
+
+.form-check{
+    margin-top:5px;
+}
+
+.form-check-input{
+
+    width:18px;
+    height:18px;
+
+    cursor:pointer;
+}
+
+.form-check-input:checked{
+
+    background-color:var(--green);
+
+    border-color:var(--green);
+}
+
+.form-check-label{
+
+    margin-left:5px;
+
+    color:var(--gray);
+
+    font-size:.72rem;
+
+    line-height:1.6;
+}
+
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.success-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border:
+        1px solid
+        rgba(136,169,46,.3);
+
+    background:
+        rgba(136,169,46,.08);
+
+    color:var(--green-dark);
+
+    text-align:center;
+
+    font-size:.82rem;
+
+    font-weight:700;
+
+    animation:
+        successIn .5s ease;
+}
+
+@keyframes successIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.error-message{
+
+    display:none;
+
+    margin-top:20px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    background:
+        rgba(180,40,40,.07);
+
+    border:
+        1px solid
+        rgba(180,40,40,.20);
+
+    color:#a32929;
+
+    text-align:center;
+
+    font-size:.8rem;
+
+    font-weight:700;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    position:relative;
+
+    background:#111111;
+
+    color:#ffffff;
+
+    padding:
+        75px 0
+        30px;
+
+    text-align:center;
+}
+
+footer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--green)
+        );
+}
+
+.footer-logo{
+
+    height:80px;
+
+    max-width:220px;
+
+    object-fit:contain;
+
+    margin-bottom:22px;
+}
+
+footer h4{
+
+    font-size:1.1rem;
+
+    font-weight:800;
+}
+
+.footer-line{
+
+    width:65px;
+
+    height:3px;
+
+    margin:
+        22px auto;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--brown),
+            var(--green)
+        );
+}
+
+footer p{
+
+    color:#999999;
+
+    font-size:.8rem;
+}
+
+.copyright{
+
+    margin-top:35px;
+
+    padding-top:25px;
+
+    border-top:
+        1px solid
+        rgba(255,255,255,.08);
+
+    color:#666666;
+
+    font-size:.68rem;
+}
+
+
+/* =====================================================
+   BACK TOP
+===================================================== */
+
+.back-top{
+
+    position:fixed;
+
+    right:25px;
+    bottom:25px;
+
+    width:50px;
+    height:50px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:var(--brown);
+
+    color:#ffffff;
+
+    z-index:999;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:
+        translateY(15px);
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.18);
+}
+
+.back-top.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:
+        translateY(0);
+}
+
+.back-top:hover{
+
+    background:var(--green);
+
+    color:#ffffff;
+
+    transform:
+        translateY(-4px);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:991px){
+
+    .navbar{
+
+        background:
+            rgba(255,255,255,.97);
+
+        backdrop-filter:
+            blur(15px);
+    }
+
+    .nav-link{
+
+        color:var(--black) !important;
+
+        margin:
+            8px 0;
+    }
+
+    .nav-register{
+
+        margin:
+            10px 0;
+
+        display:inline-flex;
+    }
+
+    .hero-content{
+
+        padding:
+            150px 20px
+            100px;
+    }
+
+    .form-wrapper{
+
+        padding:
+            45px 30px;
+    }
+}
+
+
+@media(max-width:768px){
+
+    .logo{
+        height:58px;
+    }
+
+    .navbar.scrolled .logo{
+        height:52px;
+    }
+
+    .hero{
+
+        min-height:100svh;
+
+        background-position:
+            center center;
+    }
+
+    .hero-content{
+
+        padding:
+            140px 18px
+            100px;
+    }
+
+    .hero h1{
+
+        font-size:2.55rem;
+
+        letter-spacing:-1.2px;
+    }
+
+    .hero-description{
+
+        font-size:.86rem;
+
+        line-height:1.7;
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+    }
+
+    .btn-cowboy,
+    .btn-secondary-cowboy{
+
+        width:100%;
+
+        max-width:300px;
+    }
+
+    .section{
+
+        padding:
+            80px 0;
+    }
+
+    .counter-section{
+
+        padding:
+            80px 0;
+    }
+
+    .time-box{
+
+        margin-bottom:35px;
+    }
+
+    .time-box:not(:last-child)::after{
+        display:none;
+    }
+
+    .registration-section{
+
+        padding:
+            80px 0;
+    }
+
+    .form-wrapper{
+
+        padding:
+            35px 20px;
+
+        border-radius:22px;
+    }
+
+    .city-options{
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .city-card{
+
+        min-height:85px;
+    }
+
+    .scroll-down{
+        display:none;
+    }
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    *{
+
+        animation-duration:.01ms !important;
+
+        animation-iteration-count:1 !important;
+
+        transition-duration:.01ms !important;
+
+        scroll-behavior:auto !important;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a
+class="navbar-brand"
+href="#inicio">
+
+<img
+src="logoparty.png"
+class="logo"
+alt="Cowboy Party">
+
+</a>
+
+
+<button
+class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu"
+aria-label="Abrir menú">
+
+<i class="bi bi-list fs-4"></i>
+
+</button>
+
+
+<div
+class="collapse navbar-collapse"
+id="menu">
+
+<ul
+class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="#inicio">
+
+Inicio
+
+</a>
+
+</li>
+
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="#evento">
+
+Evento
+
+</a>
+
+</li>
+
+
+<li class="nav-item">
+
+<a
+class="nav-link"
+href="#registro">
+
+Registro
+
+</a>
+
+</li>
+
+
+<li class="nav-item">
+
+<a
+class="nav-link nav-register"
+href="#registro">
+
+<i class="bi bi-ticket-perforated"></i>
+
+Reservar cupo
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+id="inicio"
+class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-light"></div>
+
+
+<div
+class="hero-content"
+data-aos="fade-up"
+data-aos-duration="1200">
+
+
+<div
+class="hero-tag">
+
+<span></span>
+
+EVENTO OFICIAL · 2026
+
+</div>
+
+
+<h1>
+
+Una experiencia que
+
+<span>no querrás perderte.</span>
+
+</h1>
+
+
+<p class="hero-description">
+
+Prepárate para vivir una experiencia diferente.
+
+</p>
+
+
+<div class="hero-buttons">
+
+
+<a
+href="#registro"
+class="btn-cowboy">
+
+RESERVAR MI CUPO
+
+<i class="bi bi-arrow-right"></i>
+
+</a>
+
+
+<a
+href="#evento"
+class="btn-secondary-cowboy">
+
+CONOCER EL EVENTO
+
+<i class="bi bi-chevron-down"></i>
+
+</a>
+
+
+</div>
+
+</div>
+
+
+<a
+href="#evento"
+class="scroll-down">
+
+<i class="bi bi-chevron-down"></i>
+
+</a>
+
+
+<div class="hero-bottom-line"></div>
+
+</section>
+
+
+
+<!-- =====================================================
+     EVENTO
+===================================================== -->
+
+<section
+id="evento"
+class="section">
+
+<div class="container">
+
+
+<div
+class="section-header"
+data-aos="fade-up">
+
+<div class="section-label">
+
+LA EXPERIENCIA
+
+</div>
+
+
+<h2 class="section-title">
+
+Mucho más que una
+
+<span>fiesta.</span>
+
+</h2>
+
+
+<p class="section-description">
+
+Un espacio pensado para disfrutar,
+
+compartir y crear recuerdos que
+
+permanecerán mucho después del evento.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div
+class="col-lg-4"
+data-aos="fade-up"
+data-aos-delay="0">
+
+<div class="info-card">
+
+<div class="icon-box">
+
+<i class="bi bi-music-note-beamed"></i>
+
+</div>
+
+<h4>
+
+Experiencia única
+
+</h4>
+
+<p>
+
+Música, dinámicas, actividades y
+
+momentos especiales durante toda
+
+la jornada.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div
+class="col-lg-4"
+data-aos="fade-up"
+data-aos-delay="150">
+
+<div class="info-card">
+
+<div class="icon-box">
+
+<i class="bi bi-geo-alt"></i>
+
+</div>
+
+<h4>
+
+Un lugar especial
+
+</h4>
+
+<p>
+
+Disfruta de un ambiente diferente,
+
+rodeado de naturaleza y buena compañía.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div
+class="col-lg-4"
+data-aos="fade-up"
+data-aos-delay="300">
+
+<div class="info-card">
+
+<div class="icon-box">
+
+<i class="bi bi-people"></i>
+
+</div>
+
+<h4>
+
+Comparte y conecta
+
+</h4>
+
+<p>
+
+Una oportunidad para conocer nuevas
+
+personas, fortalecer amistades y
+
+disfrutar juntos.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CUENTA REGRESIVA
+===================================================== -->
+
+<section class="counter-section">
+
+<div class="container">
+
+
+<div
+class="counter-header"
+data-aos="fade-up">
+
+<div class="section-label">
+
+CUENTA REGRESIVA
+
+</div>
+
+<h2>
+
+El momento se acerca.
+
+</h2>
+
+<p>
+
+Nos vemos el
+
+<strong>18 de octubre de 2026.</strong>
+
+</p>
+
+</div>
+
+
+
+<div class="row">
+
+
+<div
+class="col-6 col-md-3"
+data-aos="zoom-in">
+
+<div class="time-box">
+
+<div
+id="days"
+class="time-number">
+
+00
+
+</div>
+
+<div class="time-label">
+
+DÍAS
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div
+class="col-6 col-md-3"
+data-aos="zoom-in"
+data-aos-delay="100">
+
+<div class="time-box">
+
+<div
+id="hours"
+class="time-number">
+
+00
+
+</div>
+
+<div class="time-label">
+
+HORAS
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div
+class="col-6 col-md-3"
+data-aos="zoom-in"
+data-aos-delay="200">
+
+<div class="time-box">
+
+<div
+id="minutes"
+class="time-number">
+
+00
+
+</div>
+
+<div class="time-label">
+
+MINUTOS
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div
+class="col-6 col-md-3"
+data-aos="zoom-in"
+data-aos-delay="300">
+
+<div class="time-box">
+
+<div
+id="seconds"
+class="time-number">
+
+00
+
+</div>
+
+<div class="time-label">
+
+SEGUNDOS
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     REGISTRO
+===================================================== -->
+
+<section
+id="registro"
+class="registration-section">
+
+<div class="container">
+
+
+<div
+class="form-wrapper"
+data-aos="fade-up">
+
+
+<div class="form-header">
+
+<div class="section-label">
+
+REGISTRO OFICIAL
+
+</div>
+
+
+<h2>
+
+Reserva tu
+
+<span>cupo.</span>
+
+</h2>
+
+
+<p>
+
+Completa tus datos para registrar
+
+tu participación en la Cowboy Party 2026.
+
+</p>
+
+</div>
+
+
+
+<form
+id="registrationForm"
+novalidate>
+
+
+<div class="row">
+
+
+<!-- NOMBRE -->
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+
+NOMBRE COMPLETO
+
+</label>
+
+<input
+type="text"
+class="form-control"
+name="nombre"
+placeholder="Escribe tu nombre completo"
+required>
+
+</div>
+
+
+
+<!-- WHATSAPP -->
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+
+WHATSAPP
+
+</label>
+
+<input
+type="tel"
+class="form-control"
+name="whatsapp"
+placeholder="Ej. 9999-9999"
+required>
+
+</div>
+
+
+
+<!-- CORREO -->
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+
+CORREO ELECTRÓNICO
+
+</label>
+
+<input
+type="email"
+class="form-control"
+name="email"
+placeholder="correo@ejemplo.com"
+required>
+
+</div>
+
+
+
+<!-- EDAD -->
+
+<div class="col-md-6 mb-4">
+
+<label class="form-label">
+
+EDAD
+
+</label>
+
+<input
+type="number"
+class="form-control"
+name="edad"
+placeholder="Tu edad"
+min="1"
+max="100"
+required>
+
+</div>
+
+
+
+<!-- CIUDAD -->
+
+<div class="col-12 mb-4">
+
+<label class="form-label">
+
+¿DE DÓNDE ERES?
+
+</label>
+
+
+<div class="city-options">
+
+
+<label class="city-option">
+
+<input
+type="radio"
+name="ciudad"
+value="La Ceiba"
+required>
+
+<div class="city-card">
+
+<i class="bi bi-geo-alt"></i>
+
+<span>
+
+La Ceiba
+
+</span>
+
+</div>
+
+</label>
+
+
+
+<label class="city-option">
+
+<input
+type="radio"
+name="ciudad"
+value="Arizona">
+
+<div class="city-card">
+
+<i class="bi bi-geo-alt"></i>
+
+<span>
+
+Arizona
+
+</span>
+
+</div>
+
+</label>
+
+
+
+<label class="city-option">
+
+<input
+type="radio"
+name="ciudad"
+value="Tela">
+
+<div class="city-card">
+
+<i class="bi bi-geo-alt"></i>
+
+<span>
+
+Tela
+
+</span>
+
+</div>
+
+</label>
+
+
+</div>
+
+</div>
+
+
+
+<!-- MENSAJE -->
+
+<div class="col-12 mb-4">
+
+<label class="form-label">
+
+INFORMACIÓN ADICIONAL
+
+</label>
+
+<textarea
+class="form-control"
+name="mensaje"
+placeholder="¿Hay algo que quieras comentarnos? (Opcional)">
+</textarea>
+
+</div>
+
+
+
+<!-- CHECKBOX -->
+
+<div class="col-12">
+
+<div class="form-check">
+
+<input
+class="form-check-input"
+type="checkbox"
+id="terms"
+required>
+
+<label
+class="form-check-label"
+for="terms">
+
+Confirmo que los datos proporcionados
+
+son correctos y deseo participar en el evento.
+
+</label>
+
+</div>
+
+</div>
+
+
+
+<!-- BOTON -->
+
+<div class="col-12 mt-4">
+
+<button
+type="submit"
+class="btn-cowboy w-100"
+id="submitButton">
+
+<i class="bi bi-check-circle"></i>
+
+<span>ENVIAR INSCRIPCIÓN</span>
+
+</button>
+
+</div>
+
+
+</div>
+
+</form>
+
+
+
+<!-- EXITO -->
+
+<div
+id="successMessage"
+class="success-message">
+
+<i class="bi bi-check-circle-fill"></i>
+
+&nbsp;
+
+¡Registro recibido correctamente!
+
+<br>
+
+<strong>
+
+Tu comprobante PDF se ha generado.
+
+</strong>
+
+<br>
+
+WhatsApp se abrirá con la información de tu inscripción.
+
+</div>
+
+
+
+<!-- ERROR -->
+
+<div
+id="errorMessage"
+class="error-message">
+
+<i class="bi bi-exclamation-circle-fill"></i>
+
+&nbsp;
+
+No pudimos procesar tu inscripción.
+
+Por favor intenta nuevamente.
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="container">
+
+<img
+src="logoparty.jpg"
+class="footer-logo"
+alt="Cowboy Party">
+
+
+<h4>
+
+Cowboy Party 2026
+
+</h4>
+
+
+<div class="footer-line"></div>
+
+
+<p>
+
+Una experiencia diferente.
+
+Una historia para recordar.
+
+</p>
+
+
+<div class="copyright">
+
+© 2026 Cowboy Party.
+
+Todos los derechos reservados.
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<a
+href="#inicio"
+class="back-top"
+id="backTop">
+
+<i class="bi bi-arrow-up"></i>
+
+</a>
+
+
+
+<!-- =====================================================
+     BOOTSTRAP JS
+===================================================== -->
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+
+<!-- =====================================================
+     AOS JS
+===================================================== -->
+
+<script
+src="https://unpkg.com/aos@2.3.4/dist/aos.js">
+</script>
+
+
+
+<!-- =====================================================
+     FIREBASE + REGISTRO + PDF + WHATSAPP
+===================================================== -->
+
+<script type="module">
+
+/* =====================================================
+   FIREBASE
+===================================================== */
+
+import { initializeApp }
+
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+
+
+import {
+
+    getFirestore,
+
+    collection,
+
+    addDoc,
+
+    serverTimestamp
+
+}
+
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+
+/* =====================================================
+   CONFIGURACION FIREBASE
+===================================================== */
+
+const firebaseConfig = {
+
+    apiKey:
+        "AIzaSyDA4QiJTTZJsoZpNQ1dh9M4gDCW_g2zyzA",
+
+    authDomain:
+        "cowboyparty-1e2c6.firebaseapp.com",
+
+    projectId:
+        "cowboyparty-1e2c6",
+
+    storageBucket:
+        "cowboyparty-1e2c6.firebasestorage.app",
+
+    messagingSenderId:
+        "828155637974",
+
+    appId:
+        "1:828155637974:web:09b0f574d9911a47d01977",
+
+    measurementId:
+        "G-XCQYR13D92"
+
+};
+
+
+/* =====================================================
+   INICIAR FIREBASE
+===================================================== */
+
+const app =
+    initializeApp(firebaseConfig);
+
+
+/* =====================================================
+   FIRESTORE
+===================================================== */
+
+const db =
+    getFirestore(app);
+
+
+/* =====================================================
+   ELEMENTOS
+===================================================== */
+
+const form =
+    document.getElementById(
+        "registrationForm"
+    );
+
+
+const success =
+    document.getElementById(
+        "successMessage"
+    );
+
+
+const error =
+    document.getElementById(
+        "errorMessage"
+    );
+
+
+const submitButton =
+    document.getElementById(
+        "submitButton"
+    );
+
+
+/* =====================================================
+   FUNCION PARA FORMATEAR FECHA
+===================================================== */
+
+function obtenerFecha(){
+
+    const fecha = new Date();
+
+    return fecha.toLocaleDateString(
+        "es-HN",
+        {
+            day:"2-digit",
+            month:"long",
+            year:"numeric"
+        }
+    );
+
+}
+
+
+/* =====================================================
+   GENERAR PDF PROFESIONAL
+===================================================== */
+
+function generarPDF(
+    nombre,
+    whatsapp,
+    email,
+    edad,
+    ciudad,
+    mensaje
+){
+
+    const {
+        jsPDF
+    } = window.jspdf;
+
+
+    const doc =
+        new jsPDF(
+            {
+                orientation:"portrait",
+                unit:"mm",
+                format:"a4"
+            }
+        );
+
+
+    /* =================================================
+       COLORES
+    ================================================= */
+
+    const brown =
+        [161,106,10];
+
+    const green =
+        [136,169,46];
+
+    const dark =
+        [25,25,25];
+
+    const gray =
+        [110,110,110];
+
+    const light =
+        [247,247,245];
+
+
+    /* =================================================
+       FONDO
+    ================================================= */
+
+    doc.setFillColor(
+        255,
+        255,
+        255
+    );
+
+    doc.rect(
+        0,
+        0,
+        210,
+        297,
+        "F"
+    );
+
+
+    /* =================================================
+       ENCABEZADO
+    ================================================= */
+
+    doc.setFillColor(
+        brown[0],
+        brown[1],
+        brown[2]
+    );
+
+    doc.rect(
+        0,
+        0,
+        210,
+        35,
+        "F"
+    );
+
+
+    /* =================================================
+       TITULO
+    ================================================= */
+
+    doc.setTextColor(
+        255,
+        255,
+        255
+    );
+
+    doc.setFont(
+        "helvetica",
+        "bold"
+    );
+
+    doc.setFontSize(22);
+
+    doc.text(
+        "COWBOY PARTY 2026",
+        105,
+        15,
+        {
+            align:"center"
+        }
+    );
+
+
+    doc.setFontSize(10);
+
+    doc.setFont(
+        "helvetica",
+        "normal"
+    );
+
+    doc.text(
+        "COMPROBANTE OFICIAL DE INSCRIPCIÓN",
+        105,
+        24,
+        {
+            align:"center"
+        }
+    );
+
+
+    doc.setTextColor(
+        255,
+        255,
+        255
+    );
+
+    doc.setFontSize(8);
+
+    doc.text(
+        "18 DE OCTUBRE DE 2026",
+        105,
+        30,
+        {
+            align:"center"
+        }
+    );
+
+
+    /* =================================================
+       LINEA DECORATIVA
+    ================================================= */
+
+    doc.setFillColor(
+        green[0],
+        green[1],
+        green[2]
+    );
+
+    doc.rect(
+        0,
+        35,
+        210,
+        4,
+        "F"
+    );
+
+
+    /* =================================================
+       TITULO DEL REGISTRO
+    ================================================= */
+
+    doc.setTextColor(
+        dark[0],
+        dark[1],
+        dark[2]
+    );
+
+    doc.setFont(
+        "helvetica",
+        "bold"
+    );
+
+    doc.setFontSize(16);
+
+    doc.text(
+        "Registro de participante",
+        20,
+        55
+    );
+
+
+    doc.setFont(
+        "helvetica",
+        "normal"
+    );
+
+    doc.setFontSize(9);
+
+    doc.setTextColor(
+        gray[0],
+        gray[1],
+        gray[2]
+    );
+
+    doc.text(
+        "Datos registrados correctamente en el sistema.",
+        20,
+        62
+    );
+
+
+    /* =================================================
+       TABLA
+    ================================================= */
+
+    doc.autoTable({
+
+        startY:72,
+
+        margin:{
+            left:20,
+            right:20
+        },
+
+        theme:"grid",
+
+        head:[
+            [
+                "INFORMACIÓN",
+                "DATOS DEL PARTICIPANTE"
+            ]
+        ],
+
+        body:[
+
+            [
+                "Nombre completo",
+                nombre
+            ],
+
+            [
+                "WhatsApp",
+                whatsapp
+            ],
+
+            [
+                "Correo electrónico",
+                email
+            ],
+
+            [
+                "Edad",
+                String(edad)
+            ],
+
+            [
+                "Ciudad",
+                ciudad
+            ],
+
+            [
+                "Fecha de registro",
+                obtenerFecha()
+            ],
+
+            [
+                "Evento",
+                "Cowboy Party 2026"
+            ],
+
+            [
+                "Fecha del evento",
+                "18 de octubre de 2026"
+            ],
+
+            [
+                "Información adicional",
+                mensaje || "Sin información adicional"
+            ]
+
+        ],
+
+        styles:{
+
+            font:"helvetica",
+
+            fontSize:9,
+
+            cellPadding:5,
+
+            textColor:[
+                45,
+                45,
+                45
+            ],
+
+            lineColor:[
+                220,
+                220,
+                220
+            ],
+
+            lineWidth:.2
+
+        },
+
+        headStyles:{
+
+            fillColor:[
+                brown[0],
+                brown[1],
+                brown[2]
+            ],
+
+            textColor:[
+                255,
+                255,
+                255
+            ],
+
+            fontStyle:"bold",
+
+            halign:"center"
+
+        },
+
+        columnStyles:{
+
+            0:{
+                cellWidth:55,
+                fontStyle:"bold"
+            },
+
+            1:{
+                cellWidth:115
+            }
+
+        },
+
+        alternateRowStyles:{
+
+            fillColor:[
+                249,
+                249,
+                247
+            ]
+
+        }
+
+    });
+
+
+    /* =================================================
+       PIE DEL PDF
+    ================================================= */
+
+    const finalY =
+        doc.lastAutoTable.finalY + 18;
+
+
+    doc.setDrawColor(
+        225,
+        225,
+        225
+    );
+
+    doc.line(
+        20,
+        finalY,
+        190,
+        finalY
+    );
+
+
+    doc.setTextColor(
+        gray[0],
+        gray[1],
+        gray[2]
+    );
+
+    doc.setFont(
+        "helvetica",
+        "normal"
+    );
+
+    doc.setFontSize(8);
+
+
+    doc.text(
+        "Este documento confirma el registro de participación.",
+        105,
+        finalY + 9,
+        {
+            align:"center"
+        }
+    );
+
+
+    doc.setFont(
+        "helvetica",
+        "bold"
+    );
+
+    doc.setTextColor(
+        brown[0],
+        brown[1],
+        brown[2]
+    );
+
+    doc.text(
+        "Cowboy Party 2026",
+        105,
+        finalY + 16,
+        {
+            align:"center"
+        }
+    );
+
+
+    /* =================================================
+       NOMBRE DEL ARCHIVO
+    ================================================= */
+
+    const nombreArchivo =
+        nombre
+            .replace(
+                /[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ ]/g,
+                ""
+            )
+            .trim()
+            .replace(
+                /\s+/g,
+                "_"
+            );
+
+
+    /* =================================================
+       DESCARGAR
+    ================================================= */
+
+    doc.save(
+        `CowboyParty_Registro_${nombreArchivo}.pdf`
+    );
+
+}
+
+
+/* =====================================================
+   FORMULARIO
+===================================================== */
+
+form.addEventListener(
+
+    "submit",
+
+    async function(event){
+
+        event.preventDefault();
+
+
+        /* =============================================
+           VALIDACION
+        ============================================= */
+
+        if(!form.checkValidity()){
+
+            form.classList.add(
+                "was-validated"
+            );
+
+            form.reportValidity();
+
+            return;
+
+        }
+
+
+        /* =============================================
+           OCULTAR MENSAJES
+        ============================================= */
+
+        success.style.display =
+            "none";
+
+        error.style.display =
+            "none";
+
+
+        /* =============================================
+           BOTON CARGANDO
+        ============================================= */
+
+        submitButton.disabled =
+            true;
+
+        submitButton.innerHTML = `
+
+            <span
+                class="spinner-border spinner-border-sm">
+            </span>
+
+            PROCESANDO INSCRIPCIÓN...
+
+        `;
+
+
+        /* =============================================
+           OBTENER DATOS
+        ============================================= */
+
+        const formData =
+            new FormData(form);
+
+
+        const nombre =
+            formData.get(
+                "nombre"
+            );
+
+
+        const whatsapp =
+            formData.get(
+                "whatsapp"
+            );
+
+
+        const email =
+            formData.get(
+                "email"
+            );
+
+
+        const edad =
+            Number(
+                formData.get(
+                    "edad"
+                )
+            );
+
+
+        const ciudad =
+            formData.get(
+                "ciudad"
+            );
+
+
+        const mensaje =
+            formData.get(
+                "mensaje"
+            );
+
+
+        try{
+
+
+            /* =========================================
+               GUARDAR EN FIREBASE
+            ========================================= */
+
+            await addDoc(
+
+                collection(
+                    db,
+                    "registros"
+                ),
+
+                {
+
+                    nombre:
+                        nombre,
+
+                    whatsapp:
+                        whatsapp,
+
+                    email:
+                        email,
+
+                    edad:
+                        edad,
+
+                    ciudad:
+                        ciudad,
+
+                    mensaje:
+                        mensaje || "",
+
+                    evento:
+                        "Cowboy Party 2026",
+
+                    fechaEvento:
+                        "18 de octubre de 2026",
+
+                    fechaRegistro:
+                        serverTimestamp()
+
+                }
+
+            );
+
+
+            /* =========================================
+               GENERAR PDF
+            ========================================= */
+
+            generarPDF(
+
+                nombre,
+
+                whatsapp,
+
+                email,
+
+                edad,
+
+                ciudad,
+
+                mensaje
+
+            );
+
+
+            /* =========================================
+               MENSAJE WHATSAPP
+            ========================================= */
+
+            const numeroWhatsApp =
+                "50488655980";
+
+
+            const mensajeWhatsApp =
+
+` COWBOY PARTY 2026
+
+ NUEVA INSCRIPCIÓN
+
+ Nombre: ${nombre}
+
+ WhatsApp: ${whatsapp}
+
+ Correo: ${email}
+
+ Edad: ${edad}
+
+ Ciudad: ${ciudad}
+
+Información adicional:
+${mensaje || "Sin información adicional"}
+
+Evento:
+18 de octubre de 2026
+
+Registro guardado correctamente.`;
+
+
+            const whatsappURL =
+
+                `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(
+                    mensajeWhatsApp
+                )}`;
+
+
+            /* =========================================
+               MOSTRAR EXITO
+            ========================================= */
+
+            success.style.display =
+                "block";
+
+
+            /* =========================================
+               LIMPIAR FORMULARIO
+            ========================================= */
+
+            form.reset();
+
+            form.classList.remove(
+                "was-validated"
+            );
+
+
+            /* =========================================
+               RESTAURAR BOTON
+            ========================================= */
+
+            submitButton.disabled =
+                false;
+
+            submitButton.innerHTML = `
+
+                <i class="bi bi-check-circle"></i>
+
+                <span>
+                    ENVIAR INSCRIPCIÓN
+                </span>
+
+            `;
+
+
+            /* =========================================
+               ABRIR WHATSAPP
+            ========================================= */
+
+            setTimeout(
+
+                function(){
+
+                    window.open(
+                        whatsappURL,
+                        "_blank"
+                    );
+
+                },
+
+                800
+
+            );
+
+
+            /* =========================================
+               SCROLL AL MENSAJE
+            ========================================= */
+
+            success.scrollIntoView({
+
+                behavior:"smooth",
+
+                block:"center"
+
+            });
+
+
+        }
+
+
+        catch(firebaseError){
+
+
+            console.error(
+
+                "Error Firebase:",
+
+                firebaseError
+
+            );
+
+
+            /* =========================================
+               MOSTRAR ERROR
+            ========================================= */
+
+            error.style.display =
+                "block";
+
+
+            /* =========================================
+               RESTAURAR BOTON
+            ========================================= */
+
+            submitButton.disabled =
+                false;
+
+            submitButton.innerHTML = `
+
+                <i class="bi bi-check-circle"></i>
+
+                <span>
+                    ENVIAR INSCRIPCIÓN
+                </span>
+
+            `;
+
+        }
+
+    }
+
+);
+
+</script>
+
+
+
+<!-- =====================================================
+     FUNCIONES GENERALES
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   AOS
+===================================================== */
+
+AOS.init({
+
+    duration:1000,
+
+    easing:'ease-out-cubic',
+
+    once:true,
+
+    offset:80
+
+});
+
+
+/* =====================================================
+   NAVBAR SCROLL
+===================================================== */
+
+window.addEventListener(
+
+    'scroll',
+
+    function(){
+
+        const navbar =
+            document.querySelector(
+                '.navbar'
+            );
+
+
+        const backTop =
+            document.getElementById(
+                'backTop'
+            );
+
+
+        if(
+            window.scrollY > 60
+        ){
+
+            navbar.classList.add(
+                'scrolled'
+            );
+
+        }
+
+        else{
+
+            navbar.classList.remove(
+                'scrolled'
+            );
+
+        }
+
+
+        if(
+            window.scrollY > 500
+        ){
+
+            backTop.classList.add(
+                'show'
+            );
+
+        }
+
+        else{
+
+            backTop.classList.remove(
+                'show'
+            );
+
+        }
+
+    }
+
+);
+
+
+/* =====================================================
+   CUENTA REGRESIVA
+===================================================== */
+
+/*
+
+EVENTO:
+
+18 OCTUBRE 2026
+
+6:00 PM
+
+HONDURAS UTC-6
+
+*/
+
+const eventDate =
+
+    new Date(
+        "2026-10-18T18:00:00-06:00"
+    ).getTime();
+
+
+function updateCounter(){
+
+
+    const now =
+        new Date().getTime();
+
+
+    const distance =
+        eventDate - now;
+
+
+    if(distance <= 0){
+
+
+        document.getElementById(
+            "days"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "hours"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "minutes"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "seconds"
+        ).innerText = "00";
+
+
+        return;
+
+    }
+
+
+    const days =
+
+        Math.floor(
+
+            distance /
+
+            (
+                1000 *
+                60 *
+                60 *
+                24
+            )
+
+        );
+
+
+    const hours =
+
+        Math.floor(
+
+            (
+
+                distance %
+
+                (
+                    1000 *
+                    60 *
+                    60 *
+                    24
+                )
+
+            )
+
+            /
+
+            (
+                1000 *
+                60 *
+                60
+            )
+
+        );
+
+
+    const minutes =
+
+        Math.floor(
+
+            (
+
+                distance %
+
+                (
+                    1000 *
+                    60 *
+                    60
+                )
+
+            )
+
+            /
+
+            (
+                1000 *
+                60
+            )
+
+        );
+
+
+    const seconds =
+
+        Math.floor(
+
+            (
+
+                distance %
+
+                (
+                    1000 *
+                    60
+                )
+
+            )
+
+            /
+
+            1000
+
+        );
+
+
+    document.getElementById(
+        "days"
+    ).innerText =
+
+        String(days).padStart(
+            2,
+            '0'
+        );
+
+
+    document.getElementById(
+        "hours"
+    ).innerText =
+
+        String(hours).padStart(
+            2,
+            '0'
+        );
+
+
+    document.getElementById(
+        "minutes"
+    ).innerText =
+
+        String(minutes).padStart(
+            2,
+            '0'
+        );
+
+
+    document.getElementById(
+        "seconds"
+    ).innerText =
+
+        String(seconds).padStart(
+            2,
+            '0'
+        );
+
+}
+
+
+updateCounter();
+
+
+setInterval(
+    updateCounter,
+    1000
+);
+
+
+/* =====================================================
+   CERRAR NAVBAR MOBILE
+===================================================== */
+
+document
+.querySelectorAll('.nav-link')
+.forEach(
+
+    function(link){
+
+        link.addEventListener(
+
+            'click',
+
+            function(){
+
+                const menu =
+                    document.getElementById(
+                        'menu'
+                    );
+
+
+                if(
+
+                    menu.classList.contains(
+                        'show'
+                    )
+
+                ){
+
+                    const collapse =
+
+                        bootstrap.Collapse
+                        .getInstance(
+                            menu
+                        );
+
+
+                    if(collapse){
+
+                        collapse.hide();
+
+                    }
+
+                }
+
+            }
+
+        );
+
+    }
+
+);
+
+
+/* =====================================================
+   PARALLAX SUAVE
+===================================================== */
+
+window.addEventListener(
+
+    'scroll',
+
+    function(){
+
+        const hero =
+            document.querySelector(
+                '.hero'
+            );
+
+
+        if(
+            window.innerWidth > 768
+        ){
+
+            const scroll =
+                window.scrollY;
+
+
+            hero.style.backgroundPosition =
+
+                `center ${scroll * 0.10}px`;
+
+        }
+
+    }
+
+);
+
+</script>
+
+
+</body>
+
+</html>
+```
